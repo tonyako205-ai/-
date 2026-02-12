@@ -1,0 +1,410 @@
+<html>
+<head>
+<meta charset="utf-8">
+<title>我的圖片目錄</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 20px;
+}
+
+/* 標題 */
+h1 {
+    text-align: center;
+}
+
+/* 搜尋欄 */
+#searchBar {
+    width: 300px;
+    padding: 10px;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+/* 分類按鈕 */
+.category-buttons {
+    margin-bottom: 20px;
+}
+
+.category-buttons button {
+    padding: 8px 14px;
+    margin-right: 5px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    background: white;
+}
+
+.category-buttons button:hover {
+    background: #f2f2f2;
+}
+
+/* 圖片排列 */
+.gallery {
+    display: grid;
+    gap: 15px;
+}
+
+/* 電腦版（4~6欄自動） */
+@media (min-width: 992px) {
+    .gallery {
+        grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    }
+}
+
+/* 平板 */
+@media (min-width: 600px) and (max-width: 991px) {
+    .gallery {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* 手機 */
+@media (max-width: 599px) {
+    #searchBar {
+        width: 100%;
+    }
+
+    .category-buttons button {
+        margin-bottom: 8px;
+        width: 100%;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* 圖片樣式 */
+.gallery a {
+    text-align: center;
+    text-decoration: none;
+    color: black;
+    font-size: 12px;
+}
+
+.gallery img {
+    width: 100%;
+    border: 1px solid #ccc;
+    transition: 0.2s;
+}
+
+.gallery img:hover {
+    border: 2px solid red;
+    transform: scale(1.03);
+}
+</style>
+</head>
+<body>
+
+<h1>圖片目錄</h1>
+
+<div class="category-buttons">
+    <button onclick="filterCategory('all')">全部</button>
+    <button onclick="filterCategory('壓頭')">壓頭</button>
+    <button onclick="filterCategory('PETG')">PETG</button>
+</div>
+
+<input type="text" id="searchBar" onkeyup="searchImages()" placeholder="輸入關鍵字搜尋圖片...">
+
+<div class="gallery" id="gallery">
+
+<!-- 壓頭類 -->
+<a href="33牙原盤壓頭藍色軸心.jpg" target="_blank" data-category="壓頭">
+    <img src="33牙原盤壓頭藍色軸心.jpg">
+    <div>33牙原盤壓頭藍色軸心.jpg</div>
+</a>
+
+<a href="33牙圓盤壓頭.jpg" target="_blank" data-category="壓頭">
+    <img src="33牙圓盤壓頭.jpg">
+    <div>33牙圓盤壓頭.jpg</div>
+</a>
+
+<!-- PETG 類 -->
+<a href="GSD-150-24+GSD-200-24-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GSD-150-24+GSD-200-24-PETG.jpg">
+    <div>GSD-150-24+GSD-200-24-PETG.jpg</div>
+</a>
+
+<a href="GSD-200-24-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GSD-200-24-PETG.jpg">
+    <div>GSD-200-24-PETG.jpg</div>
+</a>
+
+<a href="GT-250-24-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GT-250-24-PETG.jpg">
+    <div>GT-250-24-PETG.jpg</div>
+</a>
+
+<a href="GU400-28牙43牙-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GU400-28牙43牙-PETG.jpg">
+    <div>GU400-28牙43牙-PETG.jpg</div>
+</a>
+
+<a href="GU-25024牙28牙33牙-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GU-25024牙28牙33牙-PETG.jpg">
+    <div>GU-25024牙28牙33牙-PETG.jpg</div>
+</a>
+
+<a href="GU-25040牙43牙-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GU-25040牙43牙-PETG.jpg">
+    <div>GU-25040牙43牙-PETG.jpg</div>
+</a>
+
+<a href="GU-50033牙43牙-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GU-50033牙43牙-PETG.jpg">
+    <div>GU-50033牙43牙-PETG.jpg</div>
+</a>
+
+
+<a href="GHP-200-24+GHP-250-24+GHP-500-24-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GHP-200-24+GHP-250-24+GHP-500-24-PETG.jpg">
+    <div>GHP-200-24+GHP-250-24+GHP-500-24-PETG.jpg</div>
+</a>
+
+<a href="GHL-060-20-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GHL-060-20-PETG.jpg">
+    <div>GHL-060-20-PETG.jpg</div>
+</a>
+
+<a href="GHC-300-24+GHC-500-24-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GHC-300-24+GHC-500-24-PETG.jpg">
+    <div>GHC-300-24+GHC-500-24-PETG.jpg</div>
+</a>
+
+<a href="GHC-150-24+GHC-200-24+GHC-250-24-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GHC-150-24+GHC-200-24+GHC-250-24-PETG.jpg">
+    <div>GHC-150-24+GHC-200-24+GHC-250-24-PETG.jpg</div>
+</a>
+
+<a href="GHC-100-24+GHC-110-24+GHC-125-24-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GHC-100-24+GHC-110-24+GHC-125-24-PETG.jpg">
+    <div>GHC-100-24+GHC-110-24+GHC-125-24-PETG.jpg</div>
+</a>
+
+<a href="GHC-030-24+GHC-050-24+GHC-075-24-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GHC-030-24+GHC-050-24+GHC-075-24-PETG.jpg">
+    <div>GHC-030-24+GHC-050-24+GHC-075-24-PETG.jpg</div>
+</a>
+
+<a href="GH-250-43-PETG慕斯瓶.jpg" target="_blank" data-category="PETG">
+    <img src="GH-250-43-PETG慕斯瓶.jpg">
+    <div>GH-250-43-PETG慕斯瓶.jpg</div>
+</a>
+
+<a href="GH-250-24-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GH-250-24-PETG.jpg">
+    <div>GH-250-24-PETG.jpg</div>
+</a>
+
+<a href="GH-200-43-PETG慕斯瓶.jpg" target="_blank" data-category="PETG">
+    <img src="GH-200-43-PETG慕斯瓶.jpg">
+    <div>GH-200-43-PETG慕斯瓶.jpg</div>
+</a>
+
+<a href="GH-200-24-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GH-200-24-PETG.jpg">
+    <div>GH-200-24-PETG.jpg</div>
+</a>
+
+<a href="GH-200-43+GH-250-43+GI-300-43-PETG慕斯瓶.jpg" target="_blank" data-category="PETG">
+    <img src="GH-200-43+GH-250-43+GI-300-43-PETG慕斯瓶.jpg">
+    <div>GH-200-43+GH-250-43+GI-300-43-PETG慕斯瓶.jpg</div>
+</a>
+
+<a href="GH-150-43-PETG慕斯瓶.jpg" target="_blank" data-category="PETG">
+    <img src="GH-150-43-PETG慕斯瓶.jpg">
+    <div>GH-150-43-PETG慕斯瓶.jpg</div>
+</a>
+
+<a href="GH-150-24-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GH-150-24-PETG.jpg">
+    <div>GH-150-24-PETG.jpg</div>
+</a>
+
+<a href="GH-120-43-PETG慕斯瓶.jpg" target="_blank" data-category="PETG">
+    <img src="GH-120-43-PETG慕斯瓶.jpg">
+    <div>GH-120-43-PETG慕斯瓶.jpg</div>
+</a>
+
+<a href="GH-120-24-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GH-120-24-PETG.jpg">
+    <div>GH-120-24-PETG.jpg</div>
+</a>
+
+<a href="GH-100-43-PETG慕斯瓶.jpg" target="_blank" data-category="PETG">
+    <img src="GH-100-43-PETG慕斯瓶.jpg">
+    <div>GH-100-43-PETG慕斯瓶.jpg</div>
+</a>
+
+<a href="GH-100-24-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GH-100-24-PETG.jpg">
+    <div>GH-100-24-PETG.jpg</div>
+</a>
+
+<a href="GH-100-33+GH-150-33+GH-200-33+GI-300-33-PETG-M3慕斯瓶.jpg" target="_blank" data-category="PETG">
+    <img src="GH-100-33+GH-150-33+GH-200-33+GI-300-33-PETG-M3慕斯瓶.jpg">
+    <div>GH-100-33+GH-150-33+GH-200-33+GI-300-33-PETG-M3慕斯瓶.jpg</div>
+</a>
+
+<a href="GH-100-43+GH-120-43+GH-150-43+GH-160-43-PETG慕斯瓶.jpg" target="_blank" data-category="PETG">
+    <img src="GH-100-43+GH-120-43+GH-150-43+GH-160-43-PETG慕斯瓶.jpg">
+    <div>GH-100-43+GH-120-43+GH-150-43+GH-160-43-PETG慕斯瓶.jpg</div>
+</a>
+
+<a href="GEP-150-24-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GEP-150-24-PETG.jpg">
+    <div>GEP-150-24-PETG.jpg</div>
+</a>
+
+<a href="GEP-100-24-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GEP-100-24-PETG.jpg">
+    <div>GEP-100-24-PETG.jpg</div>
+</a>
+
+<a href="GDC-150-24+GDC-200-24-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GDC-150-24+GDC-200-24-PETG.jpg">
+    <div>GDC-150-24+GDC-200-24-PETG.jpg</div>
+</a>
+
+<a href="GCU-050-24+GCU-120-24+GCU-150-24+GCU-200-24-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GCU-050-24+GCU-120-24+GCU-150-24+GCU-200-24-PETG.jpg">
+    <div>GCU-050-24+GCU-120-24+GCU-150-24+GCU-200-24-PETG.jpg</div>
+</a>
+
+<a href="GA-250-24+GA-300-24-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GA-250-24+GA-300-24-PETG.jpg">
+    <div>GA-250-24+GA-300-24-PETG.jpg</div>
+</a>
+
+<a href="GA-120-24+GA-170-24-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GA-120-24+GA-170-24-PETG.jpg">
+    <div>GA-120-24+GA-170-24-PETG.jpg</div>
+</a>
+
+<a href="CPA-30+CPA-50+CP-30+CP-50+CP-60-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="CPA-30+CPA-50+CP-30+CP-50+CP-60-PETG.jpg">
+    <div>CPA-30+CPA-50+CP-30+CP-50+CP-60-PETG.jpg</div>
+</a>
+
+<a href="GS-005-18+GS-010-18+GS-015-18+GS-020-20-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GS-005-18+GS-010-18+GS-015-18+GS-020-20-PETG.jpg">
+    <div>GS-005-18+GS-010-18+GS-015-18+GS-020-20-PETG.jpg</div>
+</a>
+
+<a href="GQC-500-33-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GQC-500-33-PETG.jpg">
+    <div>GQC-500-33-PETG.jpg</div>
+</a>
+
+<a href="GQ-120-24-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GQ-120-24-PETG.jpg">
+    <div>GQ-120-24-PETG.jpg</div>
+</a>
+
+<a href="GQ-120-24+GQ-200-24+GQ-300-24-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GQ-120-24+GQ-200-24+GQ-300-24-PETG.jpg">
+    <div>GQ-120-24+GQ-200-24+GQ-300-24-PETG.jpg</div>
+</a>
+
+<a href="GPA-100-24-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GPA-100-24-PETG.jpg">
+    <div>GPA-100-24-PETG.jpg</div>
+</a>
+
+<a href="GPA-050-20-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GPA-050-20-PETG.jpg">
+    <div>GPA-050-20-PETG.jpg</div>
+</a>
+
+<a href="GPA-050-20+GPA-080-20-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GPA-050-20+GPA-080-20-PETG.jpg">
+    <div>GPA-050-20+GPA-080-20-PETG.jpg</div>
+</a>
+
+<a href="GPA-030-18+GP-050-24+GP-060-24-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GPA-030-18+GP-050-24+GP-060-24-PETG.jpg">
+    <div>GPA-030-18+GP-050-24+GP-060-24-PETG.jpg</div>
+</a>
+
+<a href="GP-120-24+GP-150-24+GPA-200-24-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GP-120-24+GP-150-24+GPA-200-24-PETG.jpg">
+    <div>GP-120-24+GP-150-24+GPA-200-24-PETG.jpg</div>
+</a>
+
+<a href="GP-100-30+GP-120-30+GP-150-30-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GP-100-30+GP-120-30+GP-150-30-PETG.jpg">
+    <div>GP-100-30+GP-120-30+GP-150-30-PETG.jpg</div>
+</a>
+
+<a href="GP-60-20S+GP-60-20+GP-60-24-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GP-60-20S+GP-60-20+GP-60-24-PETG.jpg">
+    <div>GP-60-20S+GP-60-20+GP-60-24-PETG.jpg</div>
+</a>
+
+<a href="GP-50-30+GP-60-30+GP-100-30-PETG-M3慕斯瓶.jpg" target="_blank" data-category="PETG">
+    <img src="GP-50-30+GP-60-30+GP-100-30-PETG-M3慕斯瓶.jpg">
+    <div>GP-50-30+GP-60-30+GP-100-30-PETG-M3慕斯瓶.jpg</div>
+</a>
+
+<a href="GP-50-24+GP-60-24+GP-100-24-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GP-50-24+GP-60-24+GP-100-24-PETG.jpg">
+    <div>GP-50-24+GP-60-24+GP-100-24-PETG.jpg</div>
+</a>
+
+<a href="GL-35-18+GHL-60-20-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GL-35-18+GHL-60-20-PETG.jpg">
+    <div>GL-35-18+GHL-60-20-PETG.jpg</div>
+</a>
+
+<a href="GI-300-43-PETG-慕斯瓶.jpg" target="_blank" data-category="PETG">
+    <img src="GI-300-43-PETG-慕斯瓶.jpg">
+    <div>GI-300-43-PETG-慕斯瓶.jpg</div>
+</a>
+
+<a href="GI-300-24-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GI-300-24-PETG.jpg">
+    <div>GI-300-24-PETG.jpg</div>
+</a>
+
+<a href="GI-220-24-PETG.jpg" target="_blank" data-category="PETG">
+    <img src="GI-220-24-PETG.jpg">
+    <div>GI-220-24-PETG.jpg</div>
+</a>
+
+
+
+</div>
+
+<script>
+function searchImages() {
+    let input = document.getElementById('searchBar').value.toLowerCase();
+    let items = document.getElementById('gallery').getElementsByTagName('a');
+
+    for (let i = 0; i < items.length; i++) {
+        let text = items[i].innerText.toLowerCase();
+
+        if (text.includes(input)) {
+            items[i].style.display = "block";   // 顯示符合的
+        } else {
+            items[i].style.display = "none";    // 隱藏不符合的
+        }
+    }
+}
+
+function filterCategory(category) {
+    let gallery = document.getElementById('gallery');
+    let items = gallery.getElementsByTagName('a');
+
+    for (let i = 0; i < items.length; i++) {
+        if (category === 'all' || items[i].dataset.category === category) {
+            items[i].style.display = "block";
+        } else {
+            items[i].style.display = "none";
+        }
+    }
+}
+</script>
+
+</body>
+</html>
