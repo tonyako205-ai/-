@@ -1,7 +1,7 @@
 <html>
 <head>
 <meta charset="utf-8">
-<title>我的圖片目錄</title>
+<title>環琦圖片目錄</title>
 
 <style>
 body {
@@ -45,7 +45,7 @@ h1 {
     gap: 15px;
 }
 
-/* 電腦版（4~6欄自動） */
+/* 電腦版 */
 @media (min-width: 992px) {
     .gallery {
         grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
@@ -87,22 +87,33 @@ h1 {
     width: 100%;
     border: 1px solid #ccc;
     transition: 0.2s;
+    border-radius: 12px;
 }
 
 .gallery img:hover {
     border: 2px solid red;
     transform: scale(1.03);
 }
+
+.gallery a div {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
 </style>
 </head>
+
 <body>
 
-<h1>圖片目錄</h1>
+<h1>環琦圖片目錄</h1>
 
 <div class="category-buttons">
-    <button onclick="filterCategory('all')">全部</button>
-    <button onclick="filterCategory('壓頭')">壓頭</button>
-    <button onclick="filterCategory('PETG')">PETG</button>
+   <button onclick="filterCategory('all')">全部</button>
+   <button onclick="filterCategory('壓頭')">壓頭</button>
+   <button onclick="filterCategory('PETG')">PETG</button>
+   <button onclick="filterCategory('PE')">PE</button>
+   <button onclick="filterCategory('慕斯瓶')">慕斯瓶</button>
 </div>
 
 <input type="text" id="searchBar" onkeyup="searchImages()" placeholder="輸入關鍵字搜尋圖片...">
@@ -187,7 +198,7 @@ h1 {
     <div>GHC-030-24+GHC-050-24+GHC-075-24-PETG.jpg</div>
 </a>
 
-<a href="GH-250-43-PETG慕斯瓶.jpg" target="_blank" data-category="PETG">
+<a href="GH-250-43-PETG慕斯瓶.jpg" target="_blank" data-category="PETG 慕斯瓶">
     <img src="GH-250-43-PETG慕斯瓶.jpg">
     <div>GH-250-43-PETG慕斯瓶.jpg</div>
 </a>
@@ -197,7 +208,7 @@ h1 {
     <div>GH-250-24-PETG.jpg</div>
 </a>
 
-<a href="GH-200-43-PETG慕斯瓶.jpg" target="_blank" data-category="PETG">
+<a href="GH-200-43-PETG慕斯瓶.jpg" target="_blank" data-category="PETG 慕斯瓶">
     <img src="GH-200-43-PETG慕斯瓶.jpg">
     <div>GH-200-43-PETG慕斯瓶.jpg</div>
 </a>
@@ -207,12 +218,12 @@ h1 {
     <div>GH-200-24-PETG.jpg</div>
 </a>
 
-<a href="GH-200-43+GH-250-43+GI-300-43-PETG慕斯瓶.jpg" target="_blank" data-category="PETG">
+<a href="GH-200-43+GH-250-43+GI-300-43-PETG慕斯瓶.jpg" target="_blank" data-category="PETG 慕斯瓶">
     <img src="GH-200-43+GH-250-43+GI-300-43-PETG慕斯瓶.jpg">
     <div>GH-200-43+GH-250-43+GI-300-43-PETG慕斯瓶.jpg</div>
 </a>
 
-<a href="GH-150-43-PETG慕斯瓶.jpg" target="_blank" data-category="PETG">
+<a href="GH-150-43-PETG慕斯瓶.jpg" target="_blank" data-category="PETG 慕斯瓶">
     <img src="GH-150-43-PETG慕斯瓶.jpg">
     <div>GH-150-43-PETG慕斯瓶.jpg</div>
 </a>
@@ -222,7 +233,7 @@ h1 {
     <div>GH-150-24-PETG.jpg</div>
 </a>
 
-<a href="GH-120-43-PETG慕斯瓶.jpg" target="_blank" data-category="PETG">
+<a href="GH-120-43-PETG慕斯瓶.jpg" target="_blank" data-category="PETG 慕斯瓶">
     <img src="GH-120-43-PETG慕斯瓶.jpg">
     <div>GH-120-43-PETG慕斯瓶.jpg</div>
 </a>
@@ -232,7 +243,7 @@ h1 {
     <div>GH-120-24-PETG.jpg</div>
 </a>
 
-<a href="GH-100-43-PETG慕斯瓶.jpg" target="_blank" data-category="PETG">
+<a href="GH-100-43-PETG慕斯瓶.jpg" target="_blank" data-category="PETG 慕斯瓶">
     <img src="GH-100-43-PETG慕斯瓶.jpg">
     <div>GH-100-43-PETG慕斯瓶.jpg</div>
 </a>
@@ -242,12 +253,12 @@ h1 {
     <div>GH-100-24-PETG.jpg</div>
 </a>
 
-<a href="GH-100-33+GH-150-33+GH-200-33+GI-300-33-PETG-M3慕斯瓶.jpg" target="_blank" data-category="PETG">
+<a href="GH-100-33+GH-150-33+GH-200-33+GI-300-33-PETG-M3慕斯瓶.jpg" target="_blank" data-category="PETG 慕斯瓶">
     <img src="GH-100-33+GH-150-33+GH-200-33+GI-300-33-PETG-M3慕斯瓶.jpg">
     <div>GH-100-33+GH-150-33+GH-200-33+GI-300-33-PETG-M3慕斯瓶.jpg</div>
 </a>
 
-<a href="GH-100-43+GH-120-43+GH-150-43+GH-160-43-PETG慕斯瓶.jpg" target="_blank" data-category="PETG">
+<a href="GH-100-43+GH-120-43+GH-150-43+GH-160-43-PETG慕斯瓶.jpg" target="_blank" data-category="PETG 慕斯瓶">
     <img src="GH-100-43+GH-120-43+GH-150-43+GH-160-43-PETG慕斯瓶.jpg">
     <div>GH-100-43+GH-120-43+GH-150-43+GH-160-43-PETG慕斯瓶.jpg</div>
 </a>
@@ -342,7 +353,7 @@ h1 {
     <div>GP-60-20S+GP-60-20+GP-60-24-PETG.jpg</div>
 </a>
 
-<a href="GP-50-30+GP-60-30+GP-100-30-PETG-M3慕斯瓶.jpg" target="_blank" data-category="PETG">
+<a href="GP-50-30+GP-60-30+GP-100-30-PETG-M3慕斯瓶.jpg" target="_blank" data-category="PETG 慕斯瓶">
     <img src="GP-50-30+GP-60-30+GP-100-30-PETG-M3慕斯瓶.jpg">
     <div>GP-50-30+GP-60-30+GP-100-30-PETG-M3慕斯瓶.jpg</div>
 </a>
@@ -357,7 +368,7 @@ h1 {
     <div>GL-35-18+GHL-60-20-PETG.jpg</div>
 </a>
 
-<a href="GI-300-43-PETG-慕斯瓶.jpg" target="_blank" data-category="PETG">
+<a href="GI-300-43-PETG-慕斯瓶.jpg" target="_blank" data-category="PETG 慕斯瓶">
     <img src="GI-300-43-PETG-慕斯瓶.jpg">
     <div>GI-300-43-PETG-慕斯瓶.jpg</div>
 </a>
@@ -373,38 +384,453 @@ h1 {
 </a>
 
 
+<!-- PE 類 -->
+<a href="尖嘴蓋瓶3ML+6ML+10ML-PE.jpg" target="_blank" data-category="PE">
+    <img src="尖嘴蓋瓶3ML+6ML+10ML-PE.jpg">
+    <div>尖嘴蓋瓶3ML+6ML+10ML-PE.jpg</div>
+</a>
+
+<a href="PSRR-500-28-PE.jpg" target="_blank" data-category="PE">
+    <img src="PSRR-500-28-PE.jpg">
+    <div>PSRR-500-28-PE.jpg</div>
+</a>
+
+<a href="PPR-300-28+PPR-500-28-PE.jpg" target="_blank" data-category="PE">
+    <img src="PPR-300-28+PPR-500-28-PE.jpg">
+    <div>PPR-300-28+PPR-500-28-PE.jpg</div>
+</a>
+
+<a href="POB-125-24-PE.jpg" target="_blank" data-category="PE">
+    <img src="POB-125-24-PE.jpg">
+    <div>POB-125-24-PE.jpg</div>
+</a>
+
+<a href="PAK-750-PE.jpg" target="_blank" data-category="PE">
+    <img src="PAK-750-PE.jpg">
+    <div>PAK-750-PE.jpg</div>
+</a>
+
+<a href="LES-200+LES-350+LES-360-PE.jpg" target="_blank" data-category="PE">
+    <img src="LES-200+LES-350+LES-360-PE.jpg">
+    <div>LES-200+LES-350+LES-360-PE.jpg</div>
+</a>
+
+<a href="LEK-750-PE.jpg" target="_blank" data-category="PE">
+    <img src="LEK-750-PE.jpg">
+    <div>LEK-750-PE.jpg</div>
+</a>
+
+<a href="LED-125-PE.jpg" target="_blank" data-category="PE">
+    <img src="LED-125-PE.jpg">
+    <div>LED-125-PE.jpg</div>
+</a>
+
+<a href="EY-1000-33-PE.jpg" target="_blank" data-category="PE">
+    <img src="EY-1000-33-PE.jpg">
+    <div>EY-1000-33-PE.jpg</div>
+</a>
+
+<a href="EY-500-33-PE.jpg" target="_blank" data-category="PE">
+    <img src="EY-500-33-PE.jpg">
+    <div>EY-500-33-PE.jpg</div>
+</a>
+
+<a href="EY-250-33-PE.jpg" target="_blank" data-category="PE">
+    <img src="EY-250-33-PE.jpg">
+    <div>EY-250-33-PE.jpg</div>
+</a>
+
+<a href="EY-250+EY-500+EY-1000-PE.jpg" target="_blank" data-category="PE">
+    <img src="EY-250+EY-500+EY-1000-PE.jpg">
+    <div>EY-250+EY-500+EY-1000-PE.jpg</div>
+</a>
+
+<a href="EXC-35-PE.jpg" target="_blank" data-category="PE">
+    <img src="EXC-35-PE.jpg">
+    <div>EXC-35-PE.jpg</div>
+</a>
+
+<a href="EX-250-PE.jpg" target="_blank" data-category="PE">
+    <img src="EX-250-PE.jpg">
+    <div>EX-250-PE.jpg</div>
+</a>
+
+<a href="EX-180-PE.jpg" target="_blank" data-category="PE">
+    <img src="EX-180-PE.jpg">
+    <div>EX-180-PE.jpg</div>
+</a>
+
+<a href="EX-120-PE.jpg" target="_blank" data-category="PE">
+    <img src="EX-120-PE.jpg">
+    <div>EX-120-PE.jpg</div>
+</a>
+
+<a href="EX-100-PE.jpg" target="_blank" data-category="PE">
+    <img src="EX-100-PE.jpg">
+    <div>EX-100-PE.jpg</div>
+</a>
+
+<a href="ETR-1000-28-PE.jpg" target="_blank" data-category="PE">
+    <img src="ETR-1000-28-PE.jpg">
+    <div>ETR-1000-28-PE.jpg</div>
+</a>
+
+<a href="ETR-750-28-PE.jpg" target="_blank" data-category="PE">
+    <img src="ETR-750-28-PE.jpg">
+    <div>ETR-750-28-PE.jpg</div>
+</a>
+
+<a href="ETR-500-28-PE.jpg" target="_blank" data-category="PE">
+    <img src="ETR-500-28-PE.jpg">
+    <div>ETR-500-28-PE.jpg</div>
+</a>
+
+<a href="ETR-300-28+ETR-380-28-PE.jpg" target="_blank" data-category="PE">
+    <img src="ETR-300-28+ETR-380-28-PE.jpg">
+    <div>ETR-300-28+ETR-380-28-PE.jpg</div>
+</a>
+
+<a href="ESY-600-PE.jpg" target="_blank" data-category="PE">
+    <img src="ESY-600-PE.jpg">
+    <div>ESY-600-PE.jpg</div>
+</a>
+
+<a href="ESR-600-28-PE.jpg" target="_blank" data-category="PE">
+    <img src="ESR-600-28-PE.jpg">
+    <div>ESR-600-28-PE.jpg</div>
+</a>
+
+<a href="ESQ-700-PE.jpg" target="_blank" data-category="PE">
+    <img src="ESQ-700-PE.jpg">
+    <div>ESQ-700-PE.jpg</div>
+</a>
+
+<a href="ESQ-500-PE.jpg" target="_blank" data-category="PE">
+    <img src="ESQ-500-PE.jpg">
+    <div>ESQ-500-PE.jpg</div>
+</a>
+
+<a href="ES-500-28-PE.jpg" target="_blank" data-category="PE">
+    <img src="ES-500-28-PE.jpg">
+    <div>ES-500-28-PE.jpg</div>
+</a>
+
+<!-- 新增 PE 類 -->
+
+<a href="ES-300-24-PE.jpg" target="_blank" data-category="PE">
+    <img src="ES-300-24-PE.jpg">
+    <div>ES-300-24-PE.jpg</div>
+</a>
+
+<a href="ES-250-24-PE.jpg" target="_blank" data-category="PE">
+    <img src="ES-250-24-PE.jpg">
+    <div>ES-250-24-PE.jpg</div>
+</a>
+
+<a href="ES-250+ES-300+ES-500-PE.jpg" target="_blank" data-category="PE">
+    <img src="ES-250+ES-300+ES-500-PE.jpg">
+    <div>ES-250+ES-300+ES-500-PE.jpg</div>
+</a>
+
+<a href="ERC-1000-33-PE.jpg" target="_blank" data-category="PE">
+    <img src="ERC-1000-33-PE.jpg">
+    <div>ERC-1000-33-PE.jpg</div>
+</a>
+
+<a href="ERB-1000-33-PE.jpg" target="_blank" data-category="PE">
+    <img src="ERB-1000-33-PE.jpg">
+    <div>ERB-1000-33-PE.jpg</div>
+</a>
+
+<a href="ERA-1000-33-PE.jpg" target="_blank" data-category="PE">
+    <img src="ERA-1000-33-PE.jpg">
+    <div>ERA-1000-33-PE.jpg</div>
+</a>
+
+<a href="ER-500-43-PE-慕斯瓶.jpg" target="_blank" data-category="PE 慕斯瓶">
+    <img src="ER-500-43-PE-慕斯瓶.jpg">
+    <div>ER-500-43-PE-慕斯瓶.jpg</div>
+</a>
+
+<a href="ER-300-43-PE-慕斯瓶.jpg" target="_blank" data-category="PE 慕斯瓶">
+    <img src="ER-300-43-PE-慕斯瓶.jpg">
+    <div>ER-300-43-PE-慕斯瓶.jpg</div>
+</a>
+
+<a href="ER-300-40-PE-慕斯瓶.jpg" target="_blank" data-category="PE 慕斯瓶">
+    <img src="ER-300-40-PE-慕斯瓶.jpg">
+    <div>ER-300-40-PE-慕斯瓶.jpg</div>
+</a>
+
+<a href="ER-200-43-PE-慕斯瓶.jpg" target="_blank" data-category="PE 慕斯瓶">
+    <img src="ER-200-43-PE-慕斯瓶.jpg">
+    <div>ER-200-43-PE-慕斯瓶.jpg</div>
+</a>
+
+<a href="ER-200-40-PE-慕斯瓶.jpg" target="_blank" data-category="PE 慕斯瓶">
+    <img src="ER-200-40-PE-慕斯瓶.jpg">
+    <div>ER-200-40-PE-慕斯瓶.jpg</div>
+</a>
+
+<a href="EQ-200-24+EQ-300-28+EQ-500-28-PE.jpg" target="_blank" data-category="PE">
+    <img src="EQ-200-24+EQ-300-28+EQ-500-28-PE.jpg">
+    <div>EQ-200-24+EQ-300-28+EQ-500-28-PE.jpg</div>
+</a>
+
+<a href="EPD-100-24-PE.jpg" target="_blank" data-category="PE">
+    <img src="EPD-100-24-PE.jpg">
+    <div>EPD-100-24-PE.jpg</div>
+</a>
+
+<a href="EPA-320-PE.jpg" target="_blank" data-category="PE">
+    <img src="EPA-320-PE.jpg">
+    <div>EPA-320-PE.jpg</div>
+</a>
+
+<a href="EP-300-28+EP-500-28-PE.jpg" target="_blank" data-category="PE">
+    <img src="EP-300-28+EP-500-28-PE.jpg">
+    <div>EP-300-28+EP-500-28-PE.jpg</div>
+</a>
+
+<a href="EOM-250-PE.jpg" target="_blank" data-category="PE">
+    <img src="EOM-250-PE.jpg">
+    <div>EOM-250-PE.jpg</div>
+</a>
+
+<a href="EOM-40-18-PE.jpg" target="_blank" data-category="PE">
+    <img src="EOM-40-18-PE.jpg">
+    <div>EOM-40-18-PE.jpg</div>
+</a>
+
+<a href="ENU-1000-38-PE.jpg" target="_blank" data-category="PE">
+    <img src="ENU-1000-38-PE.jpg">
+    <div>ENU-1000-38-PE.jpg</div>
+</a>
+
+<a href="ENU-600-28-PE.jpg" target="_blank" data-category="PE">
+    <img src="ENU-600-28-PE.jpg">
+    <div>ENU-600-28-PE.jpg</div>
+</a>
+
+<a href="ENQ-300-28+ENQ-500-28-PE.jpg" target="_blank" data-category="PE">
+    <img src="ENQ-300-28+ENQ-500-28-PE.jpg">
+    <div>ENQ-300-28+ENQ-500-28-PE.jpg</div>
+</a>
+
+<a href="ENQ-250-24-PE.jpg" target="_blank" data-category="PE">
+    <img src="ENQ-250-24-PE.jpg">
+    <div>ENQ-250-24-PE.jpg</div>
+</a>
+
+<a href="ENQ-60-20-PE.jpg" target="_blank" data-category="PE">
+    <img src="ENQ-60-20-PE.jpg">
+    <div>ENQ-60-20-PE.jpg</div>
+</a>
+
+<a href="ENB-1000-33-PE.jpg" target="_blank" data-category="PE">
+    <img src="ENB-1000-33-PE.jpg">
+    <div>ENB-1000-33-PE.jpg</div>
+</a>
+
+<a href="ENA-700-33-PE.jpg" target="_blank" data-category="PE">
+    <img src="ENA-700-33-PE.jpg">
+    <div>ENA-700-33-PE.jpg</div>
+</a>
+
+<a href="ENA-600-33-PE.jpg" target="_blank" data-category="PE">
+    <img src="ENA-600-33-PE.jpg">
+    <div>ENA-600-33-PE.jpg</div>
+</a>
+
+<a href="EN-320-PE.jpg" target="_blank" data-category="PE">
+    <img src="EN-320-PE.jpg">
+    <div>EN-320-PE.jpg</div>
+</a>
+
+<a href="EN-200-24+EN-400-33-PE.jpg" target="_blank" data-category="PE">
+    <img src="EN-200-24+EN-400-33-PE.jpg">
+    <div>EN-200-24+EN-400-33-PE.jpg</div>
+</a>
+
+
+<a href="EMB-500-PE.jpg" target="_blank" data-category="PE">
+    <img src="EMB-500-PE.jpg">
+    <div>EMB-500-PE.jpg</div>
+</a>
+
+<a href="ELE-500-PE.jpg" target="_blank" data-category="PE">
+    <img src="ELE-500-PE.jpg">
+    <div>ELE-500-PE.jpg</div>
+</a>
+
+<a href="ELE-300-24-PE.jpg" target="_blank" data-category="PE">
+    <img src="ELE-300-24-PE.jpg">
+    <div>ELE-300-24-PE.jpg</div>
+</a>
+
+<a href="ELB-500-24-PE.jpg" target="_blank" data-category="PE">
+    <img src="ELB-500-24-PE.jpg">
+    <div>ELB-500-24-PE.jpg</div>
+</a>
+
+<a href="ELA-500-28+ELA-500-33-PE.jpg" target="_blank" data-category="PE">
+    <img src="ELA-500-28+ELA-500-33-PE.jpg">
+    <div>ELA-500-28+ELA-500-33-PE.jpg</div>
+</a>
+
+<a href="EKR-300-28-PE.jpg" target="_blank" data-category="PE">
+    <img src="EKR-300-28-PE.jpg">
+    <div>EKR-300-28-PE.jpg</div>
+</a>
+
+<a href="EKL-1000-PE.jpg" target="_blank" data-category="PE">
+    <img src="EKL-1000-PE.jpg">
+    <div>EKL-1000-PE.jpg</div>
+</a>
+
+<a href="EHR-1000-PE.jpg" target="_blank" data-category="PE">
+    <img src="EHR-1000-PE.jpg">
+    <div>EHR-1000-PE.jpg</div>
+</a>
+
+<a href="EHR-600-PE.jpg" target="_blank" data-category="PE">
+    <img src="EHR-600-PE.jpg">
+    <div>EHR-600-PE.jpg</div>
+</a>
+
+<a href="EHR-500-28-PE.jpg" target="_blank" data-category="PE">
+    <img src="EHR-500-28-PE.jpg">
+    <div>EHR-500-28-PE.jpg</div>
+</a>
+
+<a href="EH-100+EH-370-PE.jpg" target="_blank" data-category="PE">
+    <img src="EH-100+EH-370-PE.jpg">
+    <div>EH-100+EH-370-PE.jpg</div>
+</a>
+
+<a href="EF-200-43+EF-350-43-PE-慕斯瓶.jpg" target="_blank" data-category="PE 慕斯瓶">
+    <img src="EF-200-43+EF-350-43-PE-慕斯瓶.jpg">
+    <div>EF-200-43+EF-350-43-PE-慕斯瓶.jpg</div>
+</a>
+
+<a href="EF-150-43-PE-慕斯瓶.jpg" target="_blank" data-category="PE 慕斯瓶">
+    <img src="EF-150-43-PE-慕斯瓶.jpg">
+    <div>EF-150-43-PE-慕斯瓶.jpg</div>
+</a>
+
+<a href="EF-150-40-PE慕斯瓶.jpg" target="_blank" data-category="PE 慕斯瓶">
+    <img src="EF-150-40-PE慕斯瓶.jpg">
+    <div>EF-150-40-PE慕斯瓶.jpg</div>
+</a>
+
+<a href="EDR-150-28+PPR-350-28-PE.jpg" target="_blank" data-category="PE 慕斯瓶">
+    <img src="EDR-150-28+PPR-350-28-PE.jpg">
+    <div>EDR-150-28+PPR-350-28-PE.jpg</div>
+</a>
+
+<a href="EDK-2000-PE.jpg" target="_blank" data-category="PE">
+    <img src="EDK-2000-PE.jpg">
+    <div>EDK-2000-PE.jpg</div>
+</a>
+
+<a href="EDK-1000-PE.jpg" target="_blank" data-category="PE">
+    <img src="EDK-1000-PE.jpg">
+    <div>EDK-1000-PE.jpg</div>
+</a>
+
+<a href="EDB-2000-PE.jpg" target="_blank" data-category="PE">
+    <img src="EDB-2000-PE.jpg">
+    <div>EDB-2000-PE.jpg</div>
+</a>
+
+<a href="EDA-2000-PE.jpg" target="_blank" data-category="PE">
+    <img src="EDA-2000-PE.jpg">
+    <div>EDA-2000-PE.jpg</div>
+</a>
+
+<a href="EC-150+EC-200+EC-400-PE.jpg" target="_blank" data-category="PE">
+    <img src="EC-150+EC-200+EC-400-PE.jpg">
+    <div>EC-150+EC-200+EC-400-PE.jpg</div>
+</a>
+
+<a href="EC-60+EC-80+EC-100-PE.jpg" target="_blank" data-category="PE">
+    <img src="EC-60+EC-80+EC-100-PE.jpg">
+    <div>EC-60+EC-80+EC-100-PE.jpg</div>
+</a>
+
+<a href="EBR-300-28-PE.jpg" target="_blank" data-category="PE">
+    <img src="EBR-300-28-PE.jpg">
+    <div>EBR-300-28-PE.jpg</div>
+</a>
+
+<a href="EAR-300-28-PE.jpg" target="_blank" data-category="PE">
+    <img src="EAR-300-28-PE.jpg">
+    <div>EAR-300-28-PE.jpg</div>
+</a>
+
+<a href="EA-250-24+EA-300-24+EA-500-24-PE.jpg" target="_blank" data-category="PE">
+    <img src="EA-250-24+EA-300-24+EA-500-24-PE.jpg">
+    <div>EA-250-24+EA-300-24+EA-500-24-PE.jpg</div>
+</a>
+
+<a href="EA-150-24+EA-200-24+EAH-200-24-PE.jpg" target="_blank" data-category="PE">
+    <img src="EA-150-24+EA-200-24+EAH-200-24-PE.jpg">
+    <div>EA-150-24+EA-200-24+EAH-200-24-PE.jpg</div>
+</a>
+
+<a href="EA-060-24+EA-080-24+EA-100-1-24+EA-100-2-24+EA-120-24-PE.jpg" target="_blank" data-category="PE">
+    <img src="EA-060-24+EA-080-24+EA-100-1-24+EA-100-2-24+EA-120-24-PE.jpg">
+    <div>EA-060-24+EA-080-24+EA-100-1-24+EA-100-2-24+EA-120-24-PE.jpg</div>
+</a>
+
+<a href="EA-018-18+EA-020-20+EA-030-20+EA-050-20+EAR-030-20-PE.jpg" target="_blank" data-category="PE">
+    <img src="EA-018-18+EA-020-20+EA-030-20+EA-050-20+EAR-030-20-PE.jpg">
+    <div>EA-018-18+EA-020-20+EA-030-20+EA-050-20+EAR-030-20-PE.jpg</div>
+</a>
+
+<a href="點眼瓶-10-PE.jpg" target="_blank" data-category="PE">
+    <img src="點眼瓶-10-PE.jpg">
+    <div>點眼瓶-10-PE.jpg</div>
+</a>
+
+
+
 
 </div>
 
 <script>
+let currentCategory = "all";
+
 function searchImages() {
     let input = document.getElementById('searchBar').value.toLowerCase();
-    let items = document.getElementById('gallery').getElementsByTagName('a');
-
-    for (let i = 0; i < items.length; i++) {
-        let text = items[i].innerText.toLowerCase();
-
-        if (text.includes(input)) {
-            items[i].style.display = "block";   // 顯示符合的
-        } else {
-            items[i].style.display = "none";    // 隱藏不符合的
-        }
-    }
+    filterAndSearch(currentCategory, input);
 }
 
 function filterCategory(category) {
-    let gallery = document.getElementById('gallery');
-    let items = gallery.getElementsByTagName('a');
+    currentCategory = category;
+    let input = document.getElementById('searchBar').value.toLowerCase();
+    filterAndSearch(category, input);
+}
+
+function filterAndSearch(category, keyword) {
+    let items = document.querySelectorAll('#gallery a');
 
     for (let i = 0; i < items.length; i++) {
-        if (category === 'all' || items[i].dataset.category === category) {
-            items[i].style.display = "block";
+        let text = items[i].innerText.toLowerCase();
+        let categories = items[i].dataset.category.split(" ");
+
+        let matchCategory = (category === "all" || categories.includes(category));
+        let matchSearch = text.includes(keyword);
+
+        if (matchCategory && matchSearch) {
+            items[i].style.display = "";
         } else {
             items[i].style.display = "none";
         }
     }
 }
 </script>
+
 
 </body>
 </html>
